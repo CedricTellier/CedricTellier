@@ -9,7 +9,7 @@
 
 - 💬  Ask me about **C++**
 
-- 📫  How to reach me **cedric.tellier@yahoo.fr**
+- 📫  How to reach me **cedric.tellier25@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
